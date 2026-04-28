@@ -6,6 +6,15 @@
   <meta name="description" content="Aprende a crear y vender bisutería con estructura clara. Curso online con Ana Nieto — técnicas, pricing, marca y marketing. Nivel básico a intermedio." />
   <title>Bisutería Creativa — Curso Online con Ana Nieto</title>
 
+  <!-- Google tag (gtag.js) — ID: AW-18080361247 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18080361247"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18080361247');
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
@@ -14,13 +23,22 @@
 </head>
 <body>
 
+  <!-- ============================================================
+       FONDO DE SEDA — capa parallax de degradado animado
+       (aria-hidden: es puramente decorativo)
+       ============================================================ -->
   <div class="silk-bg" aria-hidden="true"></div>
 
 
+  <!-- ============================================================
+       NAVBAR STICKY
+       ============================================================ -->
   <nav class="navbar" aria-label="Navegación principal">
     <div class="container navbar__inner">
       <span class="navbar__brand">Bisutería Creativa</span>
+      <!-- LINK DE AFILIADO NAVBAR -->
       <a href="https://go.hotmart.com/D105424677W?dp=1"
+         id="btn-cta-navbar"
          class="btn btn--nav btn--glint"
          target="_blank"
          rel="noopener noreferrer">
@@ -30,6 +48,9 @@
   </nav>
 
 
+  <!-- ============================================================
+       SECCIÓN 1 · HERO
+       ============================================================ -->
   <header class="hero section" id="inicio">
     <div class="container hero__grid">
 
@@ -48,7 +69,9 @@
         </p>
 
         <div class="hero__cta-group">
+          <!-- LINK DE AFILIADO PRINCIPAL -->
           <a href="https://go.hotmart.com/D105424677W?dp=1"
+             id="btn-cta-hero"
              class="btn btn--primary btn--large btn--glint"
              target="_blank"
              rel="noopener noreferrer">
@@ -72,6 +95,10 @@
 
       <div class="hero__visual" data-animate="fade-left">
         <div class="hero__images">
+          <!--
+            IMAGEN PRINCIPAL DEL HERO
+            Archivo: hero-mockup.png.png — misma carpeta que index.html
+          -->
           <img
             src="hero-mockup.png.png"
             alt="Mockup del curso El Rentable Negocio de la Bisutería Creativa"
@@ -79,12 +106,18 @@
             loading="eager"
           />
           <div class="hero__details-row">
+            <!--
+              IMAGEN MATERIALES — Archivo: material-detalle.jpg.png
+            -->
             <img
               src="material-detalle.jpg.png"
               alt="Materiales de bisutería utilizados en el curso"
               class="hero__detail-img"
               loading="lazy"
             />
+            <!--
+              IMAGEN JOYA — Archivo: joya-detalle.jpg.png
+            -->
             <img
               src="joya-detalle.jpg.png"
               alt="Pieza de bisutería artesanal resultado del curso"
@@ -99,6 +132,9 @@
   </header>
 
 
+  <!-- ============================================================
+       FRANJA DE CONFIANZA
+       ============================================================ -->
   <div class="trust-bar" aria-label="Indicadores de confianza">
     <div class="container trust-bar__inner">
       <div class="trust-bar__item">🎬 32 videos HD</div>
@@ -111,6 +147,9 @@
   </div>
 
 
+  <!-- ============================================================
+       SECCIÓN 2 · IDENTIFICACIÓN
+       ============================================================ -->
   <section class="pain section" id="para-quien">
     <div class="container">
       <h2 class="section-title text-center" data-animate="fade-up">¿Reconoces alguna de estas situaciones?</h2>
@@ -177,6 +216,9 @@
   </section>
 
 
+  <!-- ============================================================
+       SECCIÓN 3 · MINI-LECCIÓN INTERACTIVA
+       ============================================================ -->
   <section class="lesson section" id="leccion">
     <div class="container lesson__inner">
 
@@ -246,6 +288,9 @@
   </section>
 
 
+  <!-- ============================================================
+       GALERÍA VISUAL
+       ============================================================ -->
   <section class="gallery section" id="galeria">
     <div class="container">
       <h2 class="section-title text-center" data-animate="fade-up">Mira parte del estilo visual del curso</h2>
@@ -272,12 +317,16 @@
     </div>
   </section>
 
+  <!-- Lightbox simple -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
     <button class="lightbox__close" id="lightbox-close" aria-label="Cerrar imagen">✕</button>
     <img src="" alt="" class="lightbox__img" id="lightbox-img" />
   </div>
 
 
+  <!-- ============================================================
+       SECCIÓN 4 · CONTENIDO DEL CURSO
+       ============================================================ -->
   <section class="course section" id="contenido">
     <div class="container">
       <h2 class="section-title text-center" data-animate="fade-up">¿Qué vas a aprender?</h2>
@@ -327,6 +376,9 @@
       </div>
 
       <div class="course__collage" data-animate="fade-up">
+        <!--
+          IMAGEN COLLAGE — Archivo: collage-curso.jpg.png
+        -->
         <img
           src="collage-curso.jpg.png"
           alt="Contenido visual del curso, ebook y recursos incluidos"
@@ -358,6 +410,9 @@
   </section>
 
 
+  <!-- ============================================================
+       QUÉ VAS A PODER ORDENAR MEJOR
+       ============================================================ -->
   <section class="order-section section" id="orden">
     <div class="container">
       <h2 class="section-title text-center" data-animate="fade-up">Qué vas a poder ordenar mejor</h2>
@@ -383,6 +438,9 @@
   </section>
 
 
+  <!-- ============================================================
+       SECCIÓN 5 · BONOS
+       ============================================================ -->
   <section class="bonuses section" id="bonos">
     <div class="container">
       <span class="badge badge--green" style="display:block;width:fit-content;margin:0 auto var(--gap-sm);">Incluidos sin costo adicional</span>
@@ -436,11 +494,17 @@
   </section>
 
 
+  <!-- ============================================================
+       SECCIÓN 6 · AUTORIDAD — ANA NIETO
+       ============================================================ -->
   <section class="authority section" id="instructora">
     <div class="container authority__inner">
 
       <div class="authority__img-wrap" data-animate="fade-right">
         <div class="authority__img-container card-elevate">
+          <!--
+            IMAGEN ANA NIETO — Archivo: ana-nieto.jpg.png
+          -->
           <img
             src="ana-nieto.jpg.png"
             alt="Ana Cristina Nieto, instructora del curso de bisutería"
@@ -465,6 +529,9 @@
   </section>
 
 
+  <!-- ============================================================
+       SECCIÓN 7 · TESTIMONIOS EN VIDEO
+       ============================================================ -->
   <section class="testimonials section" id="testimonios">
     <div class="container">
       <h2 class="section-title text-center" data-animate="fade-up">Testimonios de mis estudiantes</h2>
@@ -473,6 +540,7 @@
       <div class="testimonials__videos">
         <div class="video-card card-elevate" data-animate="fade-up">
           <div class="video-wrap">
+            <!-- VIDEO 1 — cambiar ID después de /embed/ para actualizar -->
             <iframe
               src="https://www.youtube.com/embed/0b426VEAtC4"
               title="Testimonio estudiante 1 — Bisutería Creativa con Ana Nieto"
@@ -485,6 +553,7 @@
         </div>
         <div class="video-card card-elevate" data-animate="fade-up">
           <div class="video-wrap">
+            <!-- VIDEO 2 — cambiar ID después de /embed/ para actualizar -->
             <iframe
               src="https://www.youtube.com/embed/dzAQnasb_As"
               title="Testimonio estudiante 2 — Bisutería Creativa con Ana Nieto"
@@ -532,6 +601,9 @@
   </section>
 
 
+  <!-- ============================================================
+       PRE-CALIFICACIÓN
+       ============================================================ -->
   <section class="prequalify section" id="para-ti">
     <div class="container">
       <h2 class="section-title text-center" data-animate="fade-up">Antes de comprar, ten claro esto</h2>
@@ -564,6 +636,9 @@
   </section>
 
 
+  <!-- ============================================================
+       SECCIÓN 8 · PRECIO Y GARANTÍA
+       ============================================================ -->
   <section class="pricing section" id="precio">
     <div class="container pricing__inner">
 
@@ -596,7 +671,9 @@
           <p class="price-card__tag">Precio con descuento activo</p>
           <p class="price-card__price">USD 55.99</p>
           <p class="price-card__note">Pagas en la moneda de tu país · Puede aplicar IVA según tu país</p>
+          <!-- LINK DE AFILIADO — botón principal de compra -->
           <a href="https://go.hotmart.com/D105424677W?dp=1"
+             id="btn-cta-precio"
              class="btn btn--primary btn--full btn--glint"
              target="_blank"
              rel="noopener noreferrer">
@@ -616,6 +693,9 @@
   </section>
 
 
+  <!-- ============================================================
+       SECCIÓN 9 · FAQ
+       ============================================================ -->
   <section class="faq section" id="faq">
     <div class="container faq__inner">
       <h2 class="section-title text-center" data-animate="fade-up">Preguntas frecuentes</h2>
@@ -668,6 +748,9 @@
   </section>
 
 
+  <!-- ============================================================
+       SECCIÓN 10 · CTA FINAL
+       ============================================================ -->
   <section class="cta-final section" id="cta-final">
     <div class="container cta-final__inner">
 
@@ -689,7 +772,9 @@
         Todo esto por <strong>USD 55.99</strong> — con garantía de 7 días sin preguntas.
       </p>
 
+      <!-- LINK DE AFILIADO — CTA final -->
       <a href="https://go.hotmart.com/D105424677W?dp=1"
+         id="btn-cta-final"
          class="btn btn--primary btn--large btn--glint"
          target="_blank"
          rel="noopener noreferrer">
@@ -706,6 +791,9 @@
   </section>
 
 
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
   <footer class="footer">
     <div class="container footer__inner">
       <p class="footer__disclaimer">
@@ -716,8 +804,12 @@
   </footer>
 
 
+  <!-- ============================================================
+       CTA STICKY MÓVIL
+       ============================================================ -->
   <div class="sticky-cta" id="sticky-cta" aria-label="Llamada a la acción fija">
     <a href="https://go.hotmart.com/D105424677W?dp=1"
+       id="btn-cta-sticky"
        class="sticky-cta__btn btn--glint"
        target="_blank"
        rel="noopener noreferrer">
@@ -726,13 +818,25 @@
   </div>
 
 
+  <!-- ============================================================
+       BOTÓN VOLVER ARRIBA
+       ============================================================ -->
   <button class="back-to-top" id="back-to-top" aria-label="Volver al inicio">↑</button>
 
 
+  <!-- ============================================================
+       JAVASCRIPT
+       1. Animaciones al scroll
+       2. CTA sticky móvil
+       3. Botón volver arriba
+       4. Lightbox
+       ============================================================ -->
   <script>
     var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    // ============================================================
     // 1. ANIMACIONES AL SCROLL
+    // ============================================================
     (function() {
       if (prefersReducedMotion) {
         document.querySelectorAll('[data-animate]').forEach(function(el) {
@@ -754,7 +858,10 @@
       });
     })();
 
+
+    // ============================================================
     // 2. CTA STICKY MÓVIL
+    // ============================================================
     (function() {
       var stickyCta = document.getElementById('sticky-cta');
       if (!stickyCta) return;
@@ -771,7 +878,10 @@
       }, { passive: true });
     })();
 
+
+    // ============================================================
     // 3. BOTÓN VOLVER ARRIBA
+    // ============================================================
     (function() {
       var btn = document.getElementById('back-to-top');
       if (!btn) return;
@@ -783,7 +893,10 @@
       });
     })();
 
+
+    // ============================================================
     // 4. LIGHTBOX SIMPLE
+    // ============================================================
     (function() {
       var lightbox    = document.getElementById('lightbox');
       var lightboxImg = document.getElementById('lightbox-img');
@@ -818,6 +931,7 @@
         if (e.key === 'Escape' && lightbox.classList.contains('is-open')) closeLightbox();
       });
     })();
+
   </script>
 
 </body>
